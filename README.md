@@ -1,3 +1,5 @@
+> **Replaced by [proxyvet](https://github.com/ProxyHatCom/proxyvet).** This desktop app is no longer developed; use proxyvet to check proxies.
+
 # ProxyHat Checker
 
 Free open-source desktop proxy checker. Test SOCKS5 and HTTP proxies for status, latency, download speed, geolocation, and anonymity level.
